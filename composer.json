@@ -1,0 +1,45 @@
+{
+    "name": "bureaupartners/laravel-loki",
+    "description": "Zero-config Grafana Loki log driver for Laravel. Real-time, fault-tolerant, with basic auth support.",
+    "keywords": ["laravel", "loki", "grafana", "logging", "monolog", "log"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Mark Hameetman",
+            "email": "mark@bureau.partners"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "monolog/monolog": "^3.0",
+        "illuminate/support": "^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "pestphp/pest": "^2.0|^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "BureauPartners\\LaravelLoki\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "BureauPartners\\LaravelLoki\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "BureauPartners\\LaravelLoki\\LokiServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
