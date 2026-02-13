@@ -22,7 +22,7 @@ Zero-config Grafana Loki log driver for Laravel. Sends logs in real time to Loki
 ## Installation
 
 ```bash
-composer require bureaupartners/laravel-loki
+composer require bureaupartners/laravel-loki-logging
 ```
 
 The service provider is loaded automatically (Laravel auto-discovery).

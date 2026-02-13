@@ -1,5 +1,5 @@
 {
-    "name": "bureaupartners/laravel-loki",
+    "name": "bureaupartners/laravel-loki-logging",
     "description": "Zero-config Grafana Loki log driver for Laravel. Real-time, fault-tolerant, with basic auth support.",
     "keywords": ["laravel", "loki", "grafana", "logging", "monolog", "log"],
     "license": "MIT",
