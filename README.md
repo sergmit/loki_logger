@@ -15,7 +15,7 @@ Zero-config Grafana Loki log driver for Laravel. Sends logs in real time to Loki
 ## Requirements
 
 - PHP 8.2+
-- Laravel 10, 11, or 12
+- Laravel 10, 11, 12 or 13
 - PHP `ext-curl`
 - A Grafana Loki server
 
